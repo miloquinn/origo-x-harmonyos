@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Origo X local-first reader module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Origo X HarmonyOS reader"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "元知"
+    }
+  ]
+}

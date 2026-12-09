@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "元知鸿蒙原生阅读模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "元知鸿蒙版"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "元知"
+    }
+  ]
+}

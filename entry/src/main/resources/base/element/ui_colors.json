@@ -1,0 +1,22 @@
+{
+  "color": [
+    { "name": "accent_soft", "value": "#140A59F7" },
+    { "name": "glass_tint", "value": "#D9F3F5F7" },
+    { "name": "card_border", "value": "#0C000000" },
+    { "name": "card_shadow", "value": "#08000000" },
+    { "name": "segment_track", "value": "#0D000000" },
+    { "name": "tint_green", "value": "#2A7A55" },
+    { "name": "tint_green_soft", "value": "#142A7A55" },
+    { "name": "tint_amber", "value": "#AD6D24" },
+    { "name": "tint_amber_soft", "value": "#14AD6D24" },
+    { "name": "tint_purple", "value": "#6A53A8" },
+    { "name": "tint_purple_soft", "value": "#146A53A8" },
+    { "name": "tint_neutral_soft", "value": "#0D000000" },
+    { "name": "tint_warning_soft", "value": "#14E84026" },
+    { "name": "heatmap_0", "value": "#EBEFF4" },
+    { "name": "heatmap_1", "value": "#C8DCF2" },
+    { "name": "heatmap_2", "value": "#8BB8E8" },
+    { "name": "heatmap_3", "value": "#4F8FD6" },
+    { "name": "heatmap_4", "value": "#0A59F7" }
+  ]
+}

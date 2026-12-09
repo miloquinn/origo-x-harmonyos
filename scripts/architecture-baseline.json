@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "fileBudget": {
+    "default": 400,
+    "scope": [
+      "entry/src/main/ets/core/sources",
+      "entry/src/main/ets/core/theme",
+      "entry/src/main/ets/core/widgets",
+      "entry/src/main/ets/features",
+      "entry/src/main/ets/pages",
+      "entry/src/main/resources/rawfile/legado-runtime.js",
+      "entry/src/main/resources/rawfile/engine"
+    ],
+    "overrides": {
+      "entry/src/main/ets/core/theme/AppearanceStore.ets": {
+        "lines": 489,
+        "reason": "Shared appearance and reader preference store; split defaults/serialization when next touched."
+      },
+      "entry/src/main/ets/features/discover/DiscoverPage.ets": {
+        "lines": 343,
+        "reason": "Discovery page after toolbar and sheet consolidation; split further when next touched."
+      },
+      "entry/src/main/ets/features/reader/OnlineReaderPage.ets": {
+        "lines": 607,
+        "reason": "UI 重构中待拆（P7 抽离阅读器共用玻璃浮层后降至 400 行以下）。"
+      },
+      "entry/src/main/ets/features/reader/ReaderPage.ets": {
+        "lines": 569,
+        "reason": "UI 重构中待拆（P7 抽离阅读器共用玻璃浮层后降至 400 行以下）。"
+      },
+      "entry/src/main/resources/rawfile/legado-runtime.js": {
+        "lines": 725,
+        "reason": "Legacy interpreter; CSS/JSON/Java/Rules/Jsoup moved to engine/*.js. Delete after RuleSandbox v2 and remove this baseline."
+      }
+    }
+  },
+  "functionBudget": {
+    "max": 50,
+    "scope": [
+      "entry/src/main/ets/core/sources"
+    ]
+  },
+  "networkEntrances": [
+    "entry/src/main/ets/core/sources/LegadoTransport.ets",
+    "entry/src/main/ets/core/sources/SourceApi.ets"
+  ],
+  "runtimeEntrances": [
+    "entry/src/main/ets/core/sources/LegadoRuntime.ets"
+  ],
+  "executeEntrances": [
+    "entry/src/main/ets/core/sources/SourceApi.ets"
+  ]
+}
