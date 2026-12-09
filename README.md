@@ -140,5 +140,5 @@ node --test tests/*.test.cjs
 ## 开源许可与致谢
 
 - 本项目源代码基于 [**GNU Affero General Public License v3.0 (AGPL-3.0-only)**](LICENSE) 开源。
+- 欢迎通过 [GitHub Issues](https://github.com/miloquinn/origo-x-harmonyos/issues) 与 [Pull Requests](CONTRIBUTING.md) 参与改进；外部 PR 需签署贡献者许可协议（[CLA.md](CLA.md)），以同时授权用于开源版与官方应用商店发行版。
 - 致谢 [OpenHarmony](https://www.openharmony.cn/)、[Origo Source Protocol (ORSP)](https://github.com/miloquinn/origo-source-protocol)、[Legado](https://github.com/gedoor/legado) 开放生态，以及 Noto Serif SC、思源黑体、Instrument Sans、Newsreader 与 JetBrains Mono 等 SIL OFL 1.1 开源字体项目。
-- 欢迎通过 [GitHub Issues](https://github.com/miloquinn/origo-x-harmonyos/issues) 与 [Pull Requests](CONTRIBUTING.md) 参与改进！

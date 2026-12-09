@@ -20,6 +20,7 @@
    ```
    若修改了 ArkTS 代码，请同时执行 `hvigorw assembleHap --no-daemon` 确认可正常编译。
 
-## 许可协议
+## 许可协议与 CLA
 
-向本仓库提交 Pull Request 即表示你同意你的贡献遵循本仓库的 [GNU AGPLv3](LICENSE) 开源协议。
+- 本开源仓库源代码遵循 [GNU AGPLv3](LICENSE) 开源协议。
+- 为使社区贡献能够同时合规用于 **GNU AGPLv3 开源版** 与 **元知官方应用商店发行版**，提交 Pull Request 前需阅读并同意贡献者许可协议 [CLA.md](CLA.md)（在 PR 描述中勾选 CLA 确认框，或在 PR 下评论 `I have read the CLA Document and I hereby sign the CLA`）。
